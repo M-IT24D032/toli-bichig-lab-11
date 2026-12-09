@@ -15,6 +15,12 @@
     {
         "Entry"
         {
+        "MsmKey" = "8:_210770EB2AF24BF3B5E0D7E209A7398B"
+        "OwnerKey" = "8:_UNDEFINED"
+        "MsmSig" = "8:_UNDEFINED"
+        }
+        "Entry"
+        {
         "MsmKey" = "8:_282B35E72F2A42EB804C29A9C00EC716"
         "OwnerKey" = "8:_UNDEFINED"
         "MsmSig" = "8:_UNDEFINED"
@@ -27,13 +33,7 @@
         }
         "Entry"
         {
-        "MsmKey" = "8:_616A0234B235484D963DDE90F7EEF6C1"
-        "OwnerKey" = "8:_UNDEFINED"
-        "MsmSig" = "8:_UNDEFINED"
-        }
-        "Entry"
-        {
-        "MsmKey" = "8:_7E02D571A4BD476781EFE7FB9B586254"
+        "MsmKey" = "8:_8074EFA705444520AB68EACB81767994"
         "OwnerKey" = "8:_UNDEFINED"
         "MsmSig" = "8:_UNDEFINED"
         }
@@ -55,6 +55,12 @@
         "OwnerKey" = "8:_UNDEFINED"
         "MsmSig" = "8:_UNDEFINED"
         }
+        "Entry"
+        {
+        "MsmKey" = "8:_A8300C7F1AC6432BB3FE902D42A0738B"
+        "OwnerKey" = "8:_UNDEFINED"
+        "MsmSig" = "8:_UNDEFINED"
+        }
     }
     "Configurations"
     {
@@ -73,6 +79,14 @@
         "PrivateKeyFile" = "8:"
         "TimeStampServer" = "8:"
         "InstallerBootstrapper" = "3:2"
+            "BootstrapperCfg:{63ACBE69-63AA-4F98-B2B6-99F9E24495F2}"
+            {
+            "Enabled" = "11:TRUE"
+            "PromptEnabled" = "11:TRUE"
+            "PrerequisitesLocation" = "2:1"
+            "Url" = "8:"
+            "ComponentsUrl" = "8:"
+            }
         }
         "Release"
         {
@@ -89,6 +103,14 @@
         "PrivateKeyFile" = "8:"
         "TimeStampServer" = "8:"
         "InstallerBootstrapper" = "3:2"
+            "BootstrapperCfg:{63ACBE69-63AA-4F98-B2B6-99F9E24495F2}"
+            {
+            "Enabled" = "11:TRUE"
+            "PromptEnabled" = "11:TRUE"
+            "PrerequisitesLocation" = "2:1"
+            "Url" = "8:"
+            "ComponentsUrl" = "8:"
+            }
         }
     }
     "Deployable"
@@ -120,6 +142,26 @@
         }
         "File"
         {
+            "{1FB2D0AE-D3B9-43D4-B9DD-F88EC61E35DE}:_210770EB2AF24BF3B5E0D7E209A7398B"
+            {
+            "SourcePath" = "8:C:\\Users\\Dell Latitude 5540\\Downloads\\dict\\saved.db"
+            "TargetName" = "8:saved.db"
+            "Tag" = "8:"
+            "Folder" = "8:_112488FF148249A4AAAD8EC014542732"
+            "Condition" = "8:"
+            "Transitive" = "11:FALSE"
+            "Vital" = "11:TRUE"
+            "ReadOnly" = "11:FALSE"
+            "Hidden" = "11:FALSE"
+            "System" = "11:FALSE"
+            "Permanent" = "11:FALSE"
+            "SharedLegacy" = "11:FALSE"
+            "PackageAs" = "3:1"
+            "Register" = "3:1"
+            "Exclude" = "11:FALSE"
+            "IsDependency" = "11:FALSE"
+            "IsolateTo" = "8:"
+            }
             "{1FB2D0AE-D3B9-43D4-B9DD-F88EC61E35DE}:_423DC47AE63540B1B5356ED198AFA7CB"
             {
             "SourcePath" = "8:..\\toli bichig lab-11\\bin\\Debug\\net9.0-windows\\toli bichig lab-11.exe"
@@ -140,30 +182,10 @@
             "IsDependency" = "11:FALSE"
             "IsolateTo" = "8:"
             }
-            "{1FB2D0AE-D3B9-43D4-B9DD-F88EC61E35DE}:_616A0234B235484D963DDE90F7EEF6C1"
+            "{1FB2D0AE-D3B9-43D4-B9DD-F88EC61E35DE}:_8074EFA705444520AB68EACB81767994"
             {
-            "SourcePath" = "8:C:\\Users\\Dell Latitude 5540\\Downloads\\dict\\saved.db"
-            "TargetName" = "8:saved.db"
-            "Tag" = "8:"
-            "Folder" = "8:_112488FF148249A4AAAD8EC014542732"
-            "Condition" = "8:"
-            "Transitive" = "11:FALSE"
-            "Vital" = "11:TRUE"
-            "ReadOnly" = "11:FALSE"
-            "Hidden" = "11:FALSE"
-            "System" = "11:FALSE"
-            "Permanent" = "11:FALSE"
-            "SharedLegacy" = "11:FALSE"
-            "PackageAs" = "3:1"
-            "Register" = "3:1"
-            "Exclude" = "11:FALSE"
-            "IsDependency" = "11:FALSE"
-            "IsolateTo" = "8:"
-            }
-            "{1FB2D0AE-D3B9-43D4-B9DD-F88EC61E35DE}:_7E02D571A4BD476781EFE7FB9B586254"
-            {
-            "SourcePath" = "8:C:\\Users\\Dell Latitude 5540\\Downloads\\dict\\toli.db"
-            "TargetName" = "8:toli.db"
+            "SourcePath" = "8:..\\tol.ico"
+            "TargetName" = "8:tol.ico"
             "Tag" = "8:"
             "Folder" = "8:_112488FF148249A4AAAD8EC014542732"
             "Condition" = "8:"
@@ -237,6 +259,26 @@
             "TargetName" = "8:SQLite.Interop.dll"
             "Tag" = "8:"
             "Folder" = "8:_A26FD9C232EC413A86A31E0F9C8F8369"
+            "Condition" = "8:"
+            "Transitive" = "11:FALSE"
+            "Vital" = "11:TRUE"
+            "ReadOnly" = "11:FALSE"
+            "Hidden" = "11:FALSE"
+            "System" = "11:FALSE"
+            "Permanent" = "11:FALSE"
+            "SharedLegacy" = "11:FALSE"
+            "PackageAs" = "3:1"
+            "Register" = "3:1"
+            "Exclude" = "11:FALSE"
+            "IsDependency" = "11:FALSE"
+            "IsolateTo" = "8:"
+            }
+            "{1FB2D0AE-D3B9-43D4-B9DD-F88EC61E35DE}:_A8300C7F1AC6432BB3FE902D42A0738B"
+            {
+            "SourcePath" = "8:C:\\Users\\Dell Latitude 5540\\Downloads\\dict\\toli.db"
+            "TargetName" = "8:toli.db"
+            "Tag" = "8:"
+            "Folder" = "8:_112488FF148249A4AAAD8EC014542732"
             "Condition" = "8:"
             "Transitive" = "11:FALSE"
             "Vital" = "11:TRUE"
@@ -461,7 +503,7 @@
             "Target" = "8:_423DC47AE63540B1B5356ED198AFA7CB"
             "Folder" = "8:_4E255E8F1D874A7BBFB2C4961457DF96"
             "WorkingFolder" = "8:_112488FF148249A4AAAD8EC014542732"
-            "Icon" = "8:"
+            "Icon" = "8:_8074EFA705444520AB68EACB81767994"
             "Feature" = "8:"
             }
         }
